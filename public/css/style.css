@@ -1,0 +1,290 @@
+:root {
+    --navy: #081B4B;
+    --gold: #D4AF37;
+    --light: #F7F8FC;
+    --dark: #111827;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--light);
+    color: var(--dark);
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 8%;
+    background: var(--navy);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 55px;
+}
+
+.logo span {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.btn {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-outline {
+    border: 2px solid var(--gold);
+    color: var(--gold);
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 8%;
+
+    background:
+        linear-gradient(135deg,
+            #081B4B,
+            #102A71);
+}
+
+.hero-text {
+    color: white;
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+}
+
+.hero span {
+    color: var(--gold);
+}
+
+.hero p {
+    margin: 25px 0;
+    font-size: 1.2rem;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-image img {
+    width: 400px;
+    filter: drop-shadow(0 0 30px rgba(212, 175, 55, .5));
+}
+
+section {
+    padding: 90px 8%;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+    color: var(--navy);
+}
+
+.stats,
+.features,
+.course-grid,
+.results-grid,
+.faculty-grid {
+    display: grid;
+    gap: 25px;
+}
+
+.stats {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.features,
+.course-grid,
+.results-grid,
+.faculty-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.stat-card,
+.feature,
+.course-card,
+.result-card,
+.faculty-card,
+.testimonial-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+
+    box-shadow:
+        0 5px 25px rgba(0, 0, 0, .08);
+
+    transition: .3s;
+}
+
+.stat-card:hover,
+.feature:hover,
+.course-card:hover,
+.result-card:hover,
+.faculty-card:hover {
+    transform: translateY(-8px);
+}
+
+.feature i {
+    color: var(--gold);
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.course-card {
+    border-top: 5px solid var(--gold);
+}
+
+.result-card h1 {
+    color: var(--gold);
+}
+
+.faculty-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.testimonial-card {
+    max-width: 800px;
+    margin: auto;
+}
+
+.contact {
+    background: var(--navy);
+}
+
+.contact-box {
+    max-width: 700px;
+    margin: auto;
+}
+
+.contact h2 {
+    color: white;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+}
+
+textarea {
+    height: 150px;
+}
+
+footer {
+    background: #050F2C;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:900px) {
+
+    nav ul {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 50px;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-image img {
+        width: 250px;
+        margin-top: 40px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+}
+.admin-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #081B4B, #102A71);
+}
+
+.admin-card {
+    width: 400px;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.admin-logo {
+    width: 120px;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px;
+    object-fit: contain;
+}
